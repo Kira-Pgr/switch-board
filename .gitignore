@@ -1,0 +1,14 @@
+.env
+.next
+.next-dev
+.next-prod
+.DS_Store
+.agents
+.claude
+ClaudeCode-main
+.playwright-mcp
+skills-lock.json
+node_modules
+npm-debug.log*
+pnpm-debug.log*
+dist
